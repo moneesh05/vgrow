@@ -1,0 +1,201 @@
+/* =========================
+   Global / Theme
+========================= */
+body {
+  background: linear-gradient(to right, #f9f9f9, #e8dffb);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+h1 {
+  font-size: 30px;
+  font-weight: 500;
+  color: #660a98fd; /* purple */
+}
+
+p {
+  color: #727272cc;
+}
+
+/* =========================
+   Floating Input Container
+========================= */
+.floating-group {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+/* =========================
+   Left Icon
+========================= */
+.input-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #000;
+  font-size: 18px;
+  pointer-events: none;
+  transition: color 0.2s ease;
+}
+
+/* =========================
+   Input Field
+========================= */
+.custom-input {
+  width: 100%;
+  height: 44px;
+  font-size: 14px;
+  padding: 10px 44px; /* space for left and right icons */
+  border: 2px solid #000;
+  border-radius: 8px;
+  background: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+/* Hover background */
+.custom-input:hover {
+  background-color: #f5f5f5;
+}
+
+/* Focus effect */
+.floating-group:focus-within .custom-input {
+  border-color: #7b3aed;
+  box-shadow: 0 0 0 4px rgba(123, 58, 237, 0.1);
+  outline: none;
+}
+
+/* =========================
+   Floating Label
+========================= */
+.floating-label {
+  position: absolute;
+  left: 44px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: #777;
+  background: #fff;
+  padding: 0 6px;
+  pointer-events: none;
+  transition: all 0.14s ease;
+  z-index: 1;
+}
+
+/* Label float up */
+.custom-input:focus + .floating-label,
+.custom-input:not(:placeholder-shown) + .floating-label {
+  top: -9px;
+  left: 38px;
+  transform: none;
+  font-size: 12px;
+  color: #7b3aed;
+}
+
+/* =========================
+   Password Toggle (Eye Icon)
+========================= */
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  color: #000;
+  transition: color 0.2s ease;
+}
+
+/* Focus icon color */
+.floating-group:focus-within .input-icon,
+.floating-group:focus-within .password-toggle {
+  color: #7b3aed;
+}
+
+/* =========================
+   Error State
+========================= */
+.floating-group.error .custom-input {
+  border-color: #d93025 !important;
+  box-shadow: 0 0 0 4px rgba(217, 48, 37, 0.1);
+}
+
+.floating-group.error .input-icon,
+.floating-group.error .password-toggle,
+.floating-group.error .floating-label {
+  color: #d93025 !important;
+}
+
+.error-text {
+  color: #d93025;
+  font-size: 0.85rem;
+  margin-top: 6px;
+  margin-left: 44px;
+  line-height: 1.2;
+}
+
+/* =========================
+   Buttons
+========================= */
+.btn-color {
+  background-color: #541786cc;
+  color: white;
+  height: 44px;
+  border-radius: 6px;
+  border: none;
+  font-size: 15px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-color:hover {
+  background-color: #660a98fd;
+  color: white;
+}
+
+.btn-outline {
+  border: 2px solid #541786cc;
+  color: #541786cc;
+  height: 44px;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.btn-outline:hover {
+  background-color: #541786cc;
+  color: white;
+}
+
+/* Divider */
+hr {
+  border: none;
+  border-top: 1px solid #ccc;
+}
+/* Remove default password reveal icon in Edge/Chrome */
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+  display: none;
+}
+
+input[type="password"]::-webkit-credentials-auto-fill-button,
+input[type="password"]::-webkit-clear-button {
+  display: none;
+}
+
+input[type="password"]::-webkit-textfield-decoration-container {
+  display: none;
+}
+/* Remove default password reveal icon in Edge/Chrome */
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+  display: none;
+}
+
+input[type="password"]::-webkit-credentials-auto-fill-button,
+input[type="password"]::-webkit-clear-button {
+  display: none;
+}
+
+input[type="password"]::-webkit-textfield-decoration-container {
+  display: none;
+}
